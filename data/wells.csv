@@ -1,0 +1,11 @@
+well_id,field,status,depth_m
+W001,Oriente,Active,1918
+W002,Oriente,Active,2570
+W003,Occidente,Active,2399
+W004,Occidente,Inactive,2757
+W005,Oriente,Active,2361
+W006,Occidente,Active,3307
+W007,Oriente,Inactive,3194
+W008,Occidente,Active,2856
+W009,Oriente,Active,2882
+W010,Occidente,Active,3092
